@@ -1,0 +1,5 @@
+aiogram>=3.13.1
+yt-dlp[default]
+yt-dlp-ejs
+imageio-ffmpeg
+aiohttp
